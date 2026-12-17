@@ -87,17 +87,10 @@ def pronosticar(casos: list[Caso]) -> list[float]:
 
 
 app = FastAPI(title="Pronóstico de demanda de agua - Sector B")
-ORIGENES = os.getenv(
-    "CORS_ORIGINS",
-    "http://localhost:8080,http://127.0.0.1:8080,http://localhost:5173,http://127.0.0.1:5173",
-).split(",")
-
-app.add_middleware(
-    CORSMiddleware,
-    allow_origins=ORIGENES,
-    allow_methods=["GET", "POST"],
-    allow_headers=["Content-Type"],
-)
+# CORS: permite que la web (en otro dominio, p. ej. Vercel) llame a la API
+app.add_middleware(CORSMiddleware,
+                   allow_origins=os.getenv("ORIGENES_PERMITIDOS", "*").split(","),
+                   allow_methods=["GET", "POST"], allow_headers=["Content-Type"])
 
 
 @app.get("/salud")
