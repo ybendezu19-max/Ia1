@@ -1,0 +1,23 @@
+{
+    "version": "v2",
+    "arquitectura": "GRU",
+    "hidden_size": 32,
+    "learning_rate": 0.001,
+    "ventana": 28,
+    "extra_dim": 9,
+    "semilla": 123,
+    "RMSE": 105.03283281348875,
+    "MAE": 84.11167147421423,
+    "caracteristicas": [
+        "temp_c",
+        "lluvia_mm",
+        "feriado",
+        "dia_sin",
+        "dia_cos",
+        "anio_sin",
+        "anio_cos",
+        "tendencia",
+        "hay_lluvia"
+    ],
+    "fecha_inicio": "2021-01-01"
+}

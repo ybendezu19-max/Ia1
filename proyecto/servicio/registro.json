@@ -1,0 +1,45 @@
+{
+  "version_por_defecto": "v2",
+  "versiones": [
+    {
+      "version": "v1",
+      "parametros": {
+        "arquitectura": "LSTM",
+        "hidden_size": 32,
+        "learning_rate": null,
+        "ventana": 28,
+        "semilla": 2026
+      },
+      "metricas_validacion_2025": {
+        "RMSE": 105.185,
+        "MAE": 84.797
+      },
+      "huella_sha256": {
+        "modelo.pt": "0ba8c45217694d43a248f0a585d0c63a7170cf15a080327548b85096f6b68e02",
+        "escaladores.pkl": "56b950f1ba3f1abb0daaf9f1192bed59ff9c4cc097dd727a790084721cfa675a",
+        "config.json": "bd855543e462f86dcd1bcb8ec008650c3159db41dd1fcfe7520c338865278692"
+      },
+      "fecha_registro": "2026-12-17"
+    },
+    {
+      "version": "v2",
+      "parametros": {
+        "arquitectura": "GRU",
+        "hidden_size": 32,
+        "learning_rate": 0.001,
+        "ventana": 28,
+        "semilla": 123
+      },
+      "metricas_validacion_2025": {
+        "RMSE": 105.033,
+        "MAE": 84.112
+      },
+      "huella_sha256": {
+        "modelo.pt": "806d8c913de8cbf8432c7bb4234f2506b00d6523569d0a62d1269a9b0c2a991b",
+        "escaladores.pkl": "56b950f1ba3f1abb0daaf9f1192bed59ff9c4cc097dd727a790084721cfa675a",
+        "config.json": "380bbafbddf30c6a1c35dbef11096343dfbcc5f88adf5299339e8511bdd97a0c"
+      },
+      "fecha_registro": "2026-12-17"
+    }
+  ]
+}

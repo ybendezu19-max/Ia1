@@ -1,0 +1,97 @@
+{
+ "comprobaciones_ok": 15,
+ "comprobaciones_total": 15,
+ "detalle": [
+  {
+   "comprobación": "GET /salud → 200",
+   "ok": true,
+   "detalle": ""
+  },
+  {
+   "comprobación": "POST /predecir válido → 200 con demanda_m3 y modelo",
+   "ok": true,
+   "detalle": "código 200"
+  },
+  {
+   "comprobación": "POST cuerpo vacío → 422",
+   "ok": true,
+   "detalle": ""
+  },
+  {
+   "comprobación": "historial de 27 valores → 422",
+   "ok": true,
+   "detalle": ""
+  },
+  {
+   "comprobación": "fecha imposible → 422",
+   "ok": true,
+   "detalle": ""
+  },
+  {
+   "comprobación": "lluvia negativa → 422",
+   "ok": true,
+   "detalle": ""
+  },
+  {
+   "comprobación": "feriado = 7 → 422",
+   "ok": true,
+   "detalle": ""
+  },
+  {
+   "comprobación": "ruta inexistente → 404",
+   "ok": true,
+   "detalle": ""
+  },
+  {
+   "comprobación": "GET /predecir → 405",
+   "ok": true,
+   "detalle": ""
+  },
+  {
+   "comprobación": "GET /openapi.json → 200",
+   "ok": true,
+   "detalle": ""
+  },
+  {
+   "comprobación": "lote vacío → 422",
+   "ok": true,
+   "detalle": ""
+  },
+  {
+   "comprobación": "lote de 257 casos → 422",
+   "ok": true,
+   "detalle": ""
+  },
+  {
+   "comprobación": "p95 < 500 ms (30 peticiones)",
+   "ok": true,
+   "detalle": "p95 = 48 ms"
+  },
+  {
+   "comprobación": "POST /predecir_lote con 90 casos → 200 y n coincide",
+   "ok": true,
+   "detalle": "código 200"
+  },
+  {
+   "comprobación": "lote consistente con /predecir (≤ 1 m³)",
+   "ok": true,
+   "detalle": "dif. máx. 0.000 m³"
+  }
+ ],
+ "linea_base": {
+  "persistencia": {
+   "RMSE": 381.1456064725571,
+   "MAE": 195.8933333333334
+  },
+  "estacional_7d": {
+   "RMSE": 379.2741362714368,
+   "MAE": 216.6333333333333
+  }
+ },
+ "grupo": {
+  "RMSE": 279.2759049093873,
+  "MAE": 132.21230143229167,
+  "MAPE_%": 3.6957710750411654
+ },
+ "razon_RMSE_vs_mejor_linea_base": 0.7363431307362247
+}

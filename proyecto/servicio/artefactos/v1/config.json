@@ -1,0 +1,22 @@
+{
+    "version": "v1",
+    "arquitectura": "LSTM",
+    "hidden_size": 32,
+    "ventana": 28,
+    "extra_dim": 9,
+    "semilla": 2026,
+    "RMSE": 105.18521281808086,
+    "MAE": 84.79687274205203,
+    "caracteristicas": [
+        "temp_c",
+        "lluvia_mm",
+        "feriado",
+        "dia_sin",
+        "dia_cos",
+        "anio_sin",
+        "anio_cos",
+        "tendencia",
+        "hay_lluvia"
+    ],
+    "fecha_inicio": "2021-01-01"
+}
